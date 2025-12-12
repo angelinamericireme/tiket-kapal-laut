@@ -1,0 +1,13 @@
+--- TABLE: pembayaran ---
+id
+tiket_id
+total
+status
+created_at
+
+--- TABLE: notifikasi ---
+id
+user_id
+message
+is_read
+created_at
